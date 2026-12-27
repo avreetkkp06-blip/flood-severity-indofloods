@@ -1,0 +1,25 @@
+# Jupyter / IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Model artifacts & generated outputs
+*.joblib
+flood_station_map.html
+station_summary.csv
+
+# OS files
+.DS_Store
+Thumbs.db
